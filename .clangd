@@ -1,0 +1,11 @@
+CompileFlags:
+  Add:
+    - --target=arm-none-eabi
+    - -mcpu=cortex-m7
+    - -mthumb
+
+    # MCU 宏定义，否则很多补全失效！
+    - -DSTM32H723xx
+    - -DUSE_HAL_DRIVER
+    
+    - -ID:\QQdownload\xPack\xPack\xpack-arm-none-eabi-gcc-14.2.1-1.1\arm-none-eabi\include\c++\14.2.1

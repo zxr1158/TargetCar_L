@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        // 使用dap-link(如无线调试器时的参考配置)
+        {
+            "name": "DAPlink",
+            "cwd": "${workspaceRoot}",
+            "executable": "${workspaceRoot}/build/TargetCar_CHASSIS.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "device": "STM32H723VG",
+            "svdFile": "${workspaceRoot}/STM32H723.svd",
+            "servertype": "openocd",
+            "configFiles": [
+                "${workspaceRoot}/config/openocd_dap.cfg",
+            ],
+            "runToEntryPoint": "main",
+        },
+    ],
+}
